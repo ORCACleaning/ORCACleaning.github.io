@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="format-detection" content="telephone=no">
+<script>(function(){try{var t=localStorage.getItem('wh-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<script>/* JOB-REF (4 Dec 2026): capture the ?ref= sign-up source tag from the page address on every page and keep it for the visit (sessionStorage), so a reader who lands on any page with ?ref=x and signs up elsewhere still carries it. Letters, numbers, - and _ only, lower-cased, max 40; anything else dropped. */(function(){try{var m=new URLSearchParams(location.search).get('ref');var r=(m||'').toLowerCase().replace(/[^a-z0-9_-]/g,'').slice(0,40);if(r)sessionStorage.setItem('wh_ref',r);}catch(e){}})();</script>
+<title>Prefer a printed copy? · Western Host</title>
+<meta name="description" content="Register your interest in a printed edition of Western Host, A4 and full colour, posted anywhere in Australia. No payment and no commitment.">
+<link rel="canonical" href="https://westernhost.com.au/print/">
+
+<meta name="theme-color" content="#F5F1E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14110E" media="(prefers-color-scheme: dark)">
+<meta property="og:site_name" content="Western Host">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Prefer a printed copy? · Western Host">
+<meta property="og:description" content="Register your interest in a printed edition of Western Host, A4 and full colour, posted anywhere in Australia. No payment and no commitment.">
+<meta property="og:url" content="https://westernhost.com.au/print/">
+<meta property="og:image" content="https://westernhost.com.au/assets/img/og-cover-v2.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/assets/css/site.css">
+<link rel="preload" href="/assets/fonts/SourceSerif4-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/Poppins-Medium.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="alternate" type="application/rss+xml" title="Western Host issues" href="/feed.xml">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<script src="/assets/js/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="bar">
+    <a class="brand" href="/">Western <span>Host</span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="primary" id="nav" aria-label="Primary"><ul><li><a href="/">Home</a></li><li><a href="/issues/2026-12/" aria-current="page">Issue 1</a></li><li><a href="/subscribe/">Subscribe</a></li><li><a href="/about/">About</a></li><li><a href="/advertise/">Advertise</a></li></ul></nav>
+    <div class="head-tools"><a class="icon-btn" href="/search/" aria-label="Search the magazine"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><line x1="16.3" y1="16.3" x2="21" y2="21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></a><button class="icon-btn theme-toggle" type="button" aria-label="Switch between light and dark" aria-pressed="false"><svg class="i-sun" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="1.6" x2="12" y2="4"/><line x1="12" y1="20" x2="12" y2="22.4"/><line x1="1.6" y1="12" x2="4" y2="12"/><line x1="20" y1="12" x2="22.4" y2="12"/><line x1="4.4" y1="4.4" x2="6.1" y2="6.1"/><line x1="17.9" y1="17.9" x2="19.6" y2="19.6"/><line x1="4.4" y1="19.6" x2="6.1" y2="17.9"/><line x1="17.9" y1="6.1" x2="19.6" y2="4.4"/></g></svg><svg class="i-moon" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button></div>
+  </div>
+</header><main id="main"><div class="wrap"><div class="measure">
+    <h1 class="article-title">Prefer a printed copy?</h1>
+    <p class="standfirst">Western Host is always free to read online. We're looking at offering a printed edition, A4 and full colour, posted anywhere in Australia, for readers who prefer paper.</p>
+    <p>Price: A$32 per copy, including GST and standard delivery in Australia.</p>
+    <p>Register your interest and we'll email you when printed copies are available. No payment and no commitment.</p>
+    <p class="fine" style="font-family:var(--sans);font-size:.9rem;color:var(--small)">Sold by GG Investors Pty Ltd (ABN 57 682 794 047), Perth, Western Australia.</p>
+    <section class="signup">
+      <form id="pi-form" action="https://dzemryadwiijfybotuuw.supabase.co/functions/v1/wh-print-interest" method="post" novalidate aria-describedby="pi-result">
+        <input type="hidden" name="source_page" value="/print/">
+        <div class="field">
+          <label for="email">Email address <span class="req">(required)</span></label>
+          <input type="email" id="email" name="email" autocomplete="email" required>
+        </div>
+        <div class="field">
+          <label for="fname">First name (optional)</label>
+          <input type="text" id="fname" name="first_name" autocomplete="given-name">
+        </div>
+        <div class="field">
+          <label for="issue">Which issue</label>
+          <select id="issue" name="issue">
+            <option value="Issue 1, December 2026" selected>Issue 1, December 2026</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="copies">Number of copies</label>
+          <select id="copies" name="copies">
+            <option value="1" selected>1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+          </select>
+        </div>
+        <div class="hp" aria-hidden="true" style="position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden">
+          <label for="website">Leave this field empty</label>
+          <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+        </div>
+        <p><button class="btn" type="submit">Register my interest</button></p>
+        <p id="pi-result" class="su-result" role="status" aria-live="polite" hidden></p>
+        <p class="collection-notice">We'll use your email only to tell you about the printed edition. This does not subscribe you to the magazine or to any marketing. <a href="/privacy/">Privacy policy</a></p>
+      </form>
+    </section>
+    </div></div>
+    <script>
+    /* Printed-copy interest: the box posts to the server-side function wh-print-interest (never anywhere else); the function
+       forwards to the mail relay, which stores the row and sends ONE plain acknowledgement email. No payment, no confirmation
+       link. Without JavaScript the form posts the same fields and the function redirects back here with ?done=1 (or ?error=). */
+    (function(){
+      var API='https://dzemryadwiijfybotuuw.supabase.co/functions/v1/wh-print-interest';
+      /* JOB-REF: read ?ref= from the page address, keep it for the visit, and send this page's ?ref when present, otherwise
+         the one kept from the page the reader first landed on. */
+      function whRef(){try{var m=new URLSearchParams(location.search).get('ref');var r=(m||'').toLowerCase().replace(/[^a-z0-9_-]/g,'').slice(0,40);if(r){sessionStorage.setItem('wh_ref',r);return r;}return sessionStorage.getItem('wh_ref')||'';}catch(e){return '';}}
+      whRef();
+      var f=document.getElementById('pi-form'),out=document.getElementById('pi-result');
+      if(!f||!out)return;
+      var btn=f.querySelector('button[type=submit]');
+      var MSG={email:'Please enter a valid email address.',
+               rate:'Too many requests from this connection. Please try again in a few minutes.',
+               store:'We could not register your interest just now. Please try again in a few minutes.',
+               not_configured:'Registration is not open yet. Please try again later.',
+               origin:'This form is not allowed to use the service.'};
+      function show(cls,msg){out.hidden=false;out.className='su-result '+cls;out.textContent=msg;}
+      try{var q=new URLSearchParams(location.search);if(q.get('done'))show('su-ok','Thanks, you’re on the list for a printed copy. We’ll email you when it’s available. No payment has been taken.');var err=q.get('error');if(err)show('su-hint',MSG[err]||'Something went wrong. Please try again.');}catch(e){}
+      f.addEventListener('submit',function(e){
+        e.preventDefault();
+        var email=(f.email&&f.email.value||'').trim();
+        if(!email||email.indexOf('@')<1){show('su-hint','Please enter your email address.');if(f.email)f.email.focus();return;}
+        if(btn)btn.disabled=true;
+        show('su-hint','Registering your interest…');
+        var body={email:email,first_name:(f.first_name&&f.first_name.value||'').trim(),
+                  issue:(f.issue&&f.issue.value)||'',copies:(f.copies&&f.copies.value)||'1',
+                  ref:whRef(),source_page:(f.source_page&&f.source_page.value)||'/print/',website:(f.website&&f.website.value)||''};
+        fetch(API,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(body)})
+          .then(function(r){return r.json().catch(function(){return {ok:false};});})
+          .then(function(j){
+            if(j&&j.ok){show('su-ok',(j.message||'Thanks, you’re on the list for a printed copy. We’ll email you when it’s available. No payment has been taken.'));f.reset();}
+            else{show('su-hint',(j&&j.message)||'Something went wrong. Please try again.');if(btn)btn.disabled=false;}
+          })
+          .catch(function(){show('su-hint','We could not reach the service. Please check your connection and try again.');if(btn)btn.disabled=false;});
+      });
+    })();
+</script></main><footer class="site-footer">
+  <div class="wrap">
+    <a class="foot-wordmark" href="/">Western Host</a>
+    <p class="discl">Western Host is published by GG Investors Pty Ltd (ABN <span class="abn">57 682 794 047</span>), Perth, Western Australia.</p>
+    <nav aria-label="Footer"><ul><li><a href="/about/">About</a></li><li><a href="/advertise/">Advertise</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/corrections/">Corrections</a></li><li><a href="/subscribe/">Subscribe</a></li><li><a href="/feed.xml">RSS</a></li></ul></nav>
+    <p class="footer-tools"><button class="theme-toggle foot-toggle" type="button" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24" width="14" height="14"><circle cx="12" cy="12" r="8.6" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 3.4a8.6 8.6 0 0 1 0 17.2z" fill="currentColor"/></svg><span class="tog-light">Switch to dark</span><span class="tog-dark">Switch to light</span></button></p>
+    <p class="fine">Editor: Behzad Bagheri. Advertisements are labelled ADVERTISEMENT. Advertisers have no say over our articles. General information only, current to 17 November 2026. Not legal, tax or financial advice. Contact and corrections: <a href="mailto:westernhost@gginvestors.com.au">westernhost@gginvestors.com.au</a>.</p>
+  </div>
+</footer>
+</body></html>
