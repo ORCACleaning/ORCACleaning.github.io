@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="format-detection" content="telephone=no">
 <script>(function(){try{var t=localStorage.getItem('wh-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<script>/* JOB-REF (4 Dec 2026): capture the ?ref= sign-up source tag from the page address on every page and keep it for the visit (sessionStorage), so a reader who lands on any page with ?ref=x and signs up elsewhere still carries it. Letters, numbers, - and _ only, lower-cased, max 40; anything else dropped. */(function(){try{var m=new URLSearchParams(location.search).get('ref');var r=(m||'').toLowerCase().replace(/[^a-z0-9_-]/g,'').slice(0,40);if(r)sessionStorage.setItem('wh_ref',r);}catch(e){}})();</script>
 <title>About · Western Host</title>
 <meta name="description" content="Western Host is a free monthly magazine for Perth and WA short-stay hosts and property managers. How we work, and who publishes it.">
 <link rel="canonical" href="https://westernhost.com.au/about/">

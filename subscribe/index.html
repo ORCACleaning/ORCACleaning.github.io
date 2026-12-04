@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="format-detection" content="telephone=no">
 <script>(function(){try{var t=localStorage.getItem('wh-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<script>/* JOB-REF (4 Dec 2026): capture the ?ref= sign-up source tag from the page address on every page and keep it for the visit (sessionStorage), so a reader who lands on any page with ?ref=x and signs up elsewhere still carries it. Letters, numbers, - and _ only, lower-cased, max 40; anything else dropped. */(function(){try{var m=new URLSearchParams(location.search).get('ref');var r=(m||'').toLowerCase().replace(/[^a-z0-9_-]/g,'').slice(0,40);if(r)sessionStorage.setItem('wh_ref',r);}catch(e){}})();</script>
 <title>Subscribe free · Western Host</title>
 <meta name="description" content="Sign up to get Western Host free each month by email. Double opt-in, unsubscribe any time.">
 <link rel="canonical" href="https://westernhost.com.au/subscribe/">
@@ -76,6 +77,11 @@
        and the function sends the browser back to /subscribe/check-your-email/ (or here with ?error=). */
     (function(){
       var API='https://dzemryadwiijfybotuuw.supabase.co/functions/v1/wh-subscribe';
+      /* JOB-REF (4 Dec 2026): read ?ref= from the page address (letters, numbers, - and _ only, max 40, lower-cased;
+         anything else dropped), keep it for the visit in sessionStorage, and return the ref to send with the sign-up
+         (this page's ?ref when present, otherwise the one kept from the page the reader first landed on). */
+      function whRef(){try{var m=new URLSearchParams(location.search).get('ref');var r=(m||'').toLowerCase().replace(/[^a-z0-9_-]/g,'').slice(0,40);if(r){sessionStorage.setItem('wh_ref',r);return r;}return sessionStorage.getItem('wh_ref')||'';}catch(e){return '';}}
+      whRef();
       var f=document.getElementById('su-form'),out=document.getElementById('su-result');
       if(!f||!out)return;
       var btn=f.querySelector('button[type=submit]');
@@ -96,7 +102,7 @@
         var body={email:email,first_name:(f.first_name&&f.first_name.value||'').trim(),consent_magazine:'yes',
                   consent_publisher_marketing:(f.c2&&f.c2.checked)?'yes':'no',
                   consent_wording_version:(f.consent_wording_version&&f.consent_wording_version.value)||'',
-                  source_page:(f.source_page&&f.source_page.value)||'',website:(f.website&&f.website.value)||''};
+                  source_page:(f.source_page&&f.source_page.value)||'',ref:whRef(),website:(f.website&&f.website.value)||''};
         fetch(API,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(body)})
           .then(function(r){return r.json().catch(function(){return {ok:false};});})
           .then(function(j){
